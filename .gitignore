@@ -1,0 +1,11 @@
+# macOS
+.DS_Store
+
+# Editor temporary files
+*.swp
+*.swo
+*~
+
+# Logs and temporary files
+*.log
+*.tmp
