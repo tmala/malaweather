@@ -1,4 +1,4 @@
-# Skydays
+# MalaWeather
 
 A lightweight, single-page weather app. It opens with Bergen, Norway, as the
 default city and shows current conditions plus a five-day forecast. Use the
